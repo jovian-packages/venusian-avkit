@@ -1,7 +1,7 @@
 {
     "name": "jovian/venusian-avkit",
     "description": "A media player for Venusian on AVFoundation and AVKit: an AVPlayer shown in an AVPlayerView, through ext-avkit.",
-    "version": "0.11.0",
+    "version": "0.11.3",
     "type": "library",
     "keywords": [
         "framework",
@@ -26,8 +26,8 @@
     ],
     "require": {
         "php": "~8.4.27||^8.5.12",
-        "ext-appkit": "^0.11.2",
-        "ext-avkit": "^0.11.2"
+        "ext-appkit": "^0.11.3",
+        "ext-avkit": "^0.11.3"
     },
     "require-dev": {
         "pestphp/pest": "^4"
